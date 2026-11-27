@@ -1,0 +1,8 @@
+Login: {"userId":"698e1e24f6f9b4419544b3b8","role":"student","authToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThlMWUyNGY2ZjliNDQxOTU0NGIzYjgiLCJyb2xlIjoic3R1ZGVudCIsImlhdCI6MTc3MDkyMjU4MiwiZXhwIjoxNzcxNTI3MzgyfQ.Cv3LBFCLSC2p32VbpTYAwJpF4nfoa895LQGsEa4t3jE","onboardingCompleted":false,"name":"Test User","profilePhotoUrl":""}
+
+Token: eyJhbGciOiJIUzI1NiIs...
+
+=== GET /users/me ===
+{"userId":"698e1e24f6f9b4419544b3b8","name":"Test User","photoUrl":"","course":"","year":"","skills":[],"interests":[],"availability":"0 hours/week","hoursPerWeek":0,"preferredRole":"","preferredRoleText":"","projects":[],"certifications":[],"linkedinUrl":"","githubUrl":"","aiSummary":"","role":"student","onboardingCompleted":false}
+
+=== DONE ===
